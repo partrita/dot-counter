@@ -1,6 +1,11 @@
 # 세포 이미지에서 붉은 형광 측정하기
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/dot-counter.svg)](https://github.com/partrita/dot-counter/blob/main/LICENSE)
+
 ![](static/output.png)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/dot-counter.svg)](https://github.com/partrita/dot-counter/blob/main/LICENSE)
 
 ## 개요
 
